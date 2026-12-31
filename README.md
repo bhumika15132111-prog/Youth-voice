@@ -37,7 +37,7 @@ HTML, CSS and JavaScript.
 🤝 Contributions
 
 Contributions, suggestions and ideas are welcome.
-
+ 
 📜 License
 
 MIT License.
